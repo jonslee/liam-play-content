@@ -1,32 +1,32 @@
 {
- "activities": [
-  {
-   "id": "blockpop",
-   "kind": "color-cluster-blaster",
-   "title": "Block Pop"
-  }
- ],
- "entry": "index.html",
- "game": "Block Pop",
- "media": {
-  "audio": [
-   "audio/liam-name-chant.mp3",
-   "audio/liam-animal-sounds.mp3",
-   "audio/liam-counting-song.mp3",
-   "audio/liam-cleanup-song.mp3"
+  "activities": [
+    {
+      "id": "blockpop",
+      "kind": "color-cluster-blaster",
+      "title": "Block Pop"
+    }
   ],
-  "images": [
-   "images/liam-mascot.webp",
-   "images/frog-garden.jpg",
-   "images/frog-lilypad.jpg"
-  ],
-  "video": [
-   "video/frog-garden.mp4",
-   "video/frog-lilypad.mp4"
-  ]
- },
- "notes": "v2.154 (2026-12-01, evening run): 153rd tower 'Dinner' (a plate with a fork and spoon — yellow fork and red spoon flanking green food on a blue plate; 34 blocks, 4 clusters sizes 12/10/6/6, all 4 colours, no singletons, 0 canonical duplicates), plus a NEW 139th co-play prompt (eat dinner together — let Liam help set his place, carry his plate and cup, serve himself a little from the shared bowls saying 'more… please!', take turns serving, any scoop counts and he chooses how much; seated upright, grown-up beside him, small portions so you can always say yes to more, clear the table together). Dinner research: family-style dining — shared bowls in the middle, the child serves himself (KinderCare); the parent chooses what/when/where, the child chooses whether/how much (Ellyn Satter division of responsibility); letting the child set his own place and clear his plate is the cooperative routine (Montessori).",
- "previousGame": "classic.html",
- "updated": "2026-12-01",
- "version": 156
+  "entry": "index.html",
+  "game": "Block Pop",
+  "media": {
+    "audio": [
+      "audio/liam-name-chant.mp3",
+      "audio/liam-animal-sounds.mp3",
+      "audio/liam-counting-song.mp3",
+      "audio/liam-cleanup-song.mp3"
+    ],
+    "images": [
+      "images/liam-mascot.webp",
+      "images/frog-garden.jpg",
+      "images/frog-lilypad.jpg"
+    ],
+    "video": [
+      "video/frog-garden.mp4",
+      "video/frog-lilypad.mp4"
+    ]
+  },
+  "notes": "v2.155 (2026-12-02, morning run): 154th tower 'Bath' (a bathtub with bubbles over a rim and wide body on two feet — 31 blocks, 7 clusters sizes 4/4/5/8/6/2/2, all 4 colours, no singletons, 0 canonical duplicates), plus a NEW 140th co-play prompt (take a bath together — pour water from cup to cup saying 'pour… splash!', hold up a colander and let it rain saying 'rain… rain!', wash with a soft cloth saying 'scrub… scrub!', rinse the bubbles away saying 'squeaky clean!'; take turns pouring, any splash counts; a grown-up stays within arm’s reach the whole bath and checks the water is warm, not hot). Bath research: pouring and scooping with cups is the core bath play at 2 (CDC tips for 2-year-olds); a colander held up makes rain; washing is taught top-down with the child narrating each step (Johnson’s); AAP touch supervision — stay within arm’s reach, never leave him alone in water (HealthyChildren.org).",
+  "previousGame": "classic.html",
+  "updated": "2026-12-02",
+  "version": 157
 }
