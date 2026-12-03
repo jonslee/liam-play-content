@@ -25,8 +25,8 @@
       "video/frog-lilypad.mp4"
     ]
   },
-  "notes": "v2.157 (2026-12-02, evening run): 156th tower 'Snack' (a snack plate — two fruit pieces over cracker and cheese bands on a plate — 25 blocks, 5 clusters sizes 3/3/7/7/5, all 4 colours, no singletons, 0 canonical duplicates), plus a NEW 142nd co-play prompt (have a snack together — offer two or three little foods on a plate, let Liam choose which one to eat first saying 'pick… yum!', take turns picking, any pick counts, he decides how much and when he is full; seated upright, grown-up beside him, round foods cut lengthwise, snacks at regular times about every 2 to 3 hours, no grazing). Snack research: 3 meals + 2–3 snacks a day, every 2½–3 hours, seated and supervised, no grazing between (Children's Hospital of Wisconsin); at 2–2½ the developmental beat is choice — let him decide what to eat from what's offered, small portions, he decides how much and when full (Wyoming WIC); finger foods are the self-feeding entry — soft, bite-sized, round foods cut lengthwise, seated upright, grown-up stays close (momwithvibe; littlerei).",
+  "notes": "v2.158 (2026-12-03, morning run): Christmas prompt dedup — the duplicate 'Christmas Tree!' and 'Gingerbread!' co-play prompts flagged since v2.146 are merged into one best-of-both prompt each (COPLAY 142 → 140, SHAPES unchanged at 156, no new tower). Merged Christmas Tree keeps hang + count + star-on-top + take-off-and-hang-again + Liam-chooses-where, and adds the research beat that a grown-up anchors the tree to the wall so it can't be tugged over. Merged Gingerbread keeps cut-the-paper-man + stick-buttons + count + sniff-cinnamon + run-like-the-gingerbread-man, with the grown-up holding the spice bowl and handling real baking. Verified in-file: each title appears once, no duplicate titles remain, JS parses with node --check, classic.html untouched. Christmas research: decorate by height zone (unbreakable low, breakables high), anchor the tree, ribbon loops instead of hooks at 18mo–2½ (toddlers love handling ornaments but hooks defeat them), and AAP: avoid candy/food-shaped decorations that tempt biting.",
   "previousGame": "classic.html",
-  "updated": "2026-12-02",
-  "version": 159
+  "updated": "2026-12-03",
+  "version": 160
 }
