@@ -25,8 +25,8 @@
       "video/frog-lilypad.mp4"
     ]
   },
-  "notes": "v2.158 (2026-12-03, morning run): Christmas prompt dedup — the duplicate 'Christmas Tree!' and 'Gingerbread!' co-play prompts flagged since v2.146 are merged into one best-of-both prompt each (COPLAY 142 → 140, SHAPES unchanged at 156, no new tower). Merged Christmas Tree keeps hang + count + star-on-top + take-off-and-hang-again + Liam-chooses-where, and adds the research beat that a grown-up anchors the tree to the wall so it can't be tugged over. Merged Gingerbread keeps cut-the-paper-man + stick-buttons + count + sniff-cinnamon + run-like-the-gingerbread-man, with the grown-up holding the spice bowl and handling real baking. Verified in-file: each title appears once, no duplicate titles remain, JS parses with node --check, classic.html untouched. Christmas research: decorate by height zone (unbreakable low, breakables high), anchor the tree, ribbon loops instead of hooks at 18mo–2½ (toddlers love handling ornaments but hooks defeat them), and AAP: avoid candy/food-shaped decorations that tempt biting.",
+  "notes": "v2.159 (2026-12-03, afternoon run): Snowball tower (157th shape) + NEW toss-into-the-basket snowball prompt (141st co-play prompt). Snowball silhouette is a big snowball with a smaller snowball stacked on top (36 blocks, 4 clusters: 14/7/7/8, all 4 colours, no singletons, 0 canonical duplicates across all 157 shapes). Prompt: roll three soft snowballs from balled-up white socks, toss them underhand into a laundry basket saying 'throw… in!', start close, cheer every try. Research: underhand throwing at a close big target is the age-matched form at 24–36 months (Purdue ELM); throwing builds hand-eye coordination, motor planning, and upper-body strength; soft slow-moving objects (socks, soft balls) are the safe indoor form and misses are data, not failure. Subject check: no existing tower or prompt covers a snowball toss — Snowman is roll-and-stack, Snowflake is a paper craft, Ball is roll back and forth, Football is throw-and-hug-catch.",
   "previousGame": "classic.html",
   "updated": "2026-12-03",
-  "version": 160
+  "version": 161
 }
