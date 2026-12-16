@@ -25,8 +25,8 @@
       "video/frog-lilypad.mp4"
     ]
   },
-  "notes": "v2.196 (2026-12-15, evening run): Bridge tower (194th shape) + NEW under-and-over prompt (178th co-play prompt). Bridge silhouette is a banded arched deck over two piers with a gap between them on a wide ground row — a bridge to demolish (34 blocks, 7 clusters: 10/8/4/4/4/2/2, all 4 colours, no singletons, 0 canonical duplicates across all 194 shapes, flips and colour permutations included). Prompt: stand two stacks of big blocks apart on the floor, lay a long block or sturdy board book across, push a soft toy under saying 'under… through!' then over saying 'over… across!', take turns, then knock it down — plus the at-2 safety line (floor-level only, big blocks too large to mouth, grown-up steadies the span, never climb or stand on the bridge). Research: NAEYC notes bridge building emerges around 30 months, often copied from an adult model, and narrating spatial words (under, over, next to) during block play builds spatial language. Subject check: 'bridge' had no tower or prompt before the edit (only a metaphor in the Wake Up prompt).",
+  "notes": "v2.197 (2026-12-16, morning run): Key tower (195th shape) + NEW turn-click-peek prompt (179th co-play prompt). Key silhouette is a hollow ring over a collar and shaft with two teeth — a key to demolish (36 blocks, 10 clusters: 5/4/4/5/3/3/3/2/5/2, all 4 colours, no singletons, 0 canonical duplicates across all 195 shapes, flips and colour permutations included). Prompt: hide a soft toy behind a cushion, turn a big plastic toy key (or pretend with an empty hand) saying 'turn… click!', lift the cushion and peek in saying 'hello!', close it and lock again saying 'click! all locked', taking turns — plus the at-2 safety line (pretend only, never a real key, never lock a real door, grown-up holds the cushion). Research: lock-and-key toys for ages 2+ build fine-motor control, hand-eye coordination, and cause-and-effect through inserting and turning a key to reveal what is inside; the prompt keeps the reveal and the turn, with any attempt counting. Subject check: no Key tower or turn-click prompt before the edit.",
   "previousGame": "classic.html",
-  "updated": "2026-12-15",
-  "version": 198
+  "updated": "2026-12-16",
+  "version": 199
 }
