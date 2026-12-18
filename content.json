@@ -25,8 +25,8 @@
       "video/frog-lilypad.mp4"
     ]
   },
-  "notes": "v2.199 (2026-12-16, evening run): Puzzle tower (197th shape) + NEW pick-up-turn-fit prompt (181st co-play prompt). Puzzle silhouette is a jigsaw piece with a round tab on top and a notch in the right side (39 blocks, 4 clusters: 8/10/10/11, all 4 colours, no singletons, 0 canonical duplicates across all 197 shapes, flips and colour permutations included). Prompt: pick up one big knob-puzzle piece, turn it slowly saying 'turn… turn!', try it in its hole saying 'fit?', celebrate 'yes! it fits!', taking turns — plus the at-2 safety line (chunky knob/inset puzzle, pieces too big to mouth, no small jigsaw pieces, let him try before helping, turn together instead of forcing; big soft blocks into a cardboard box as the no-puzzle equivalent). Research: knob/inset puzzles build fine-motor grip and wrist rotation, hand-eye coordination, and spatial matching at 2, and spatial words (turn, flip) modelled during fitting are where the vocabulary lands; a few big pieces is the age-matched difficulty. Subject check: no Puzzle tower or puzzle prompt before the edit.",
+  "notes": "v2.200 (2026-12-17, afternoon run): Abacus tower (198th shape) + NEW slide-and-count prompt (182nd co-play prompt). Abacus silhouette is a framed bead counter: green top and base bars, segmented side posts, and three rows of bead groups split left and right (57 blocks, 13 clusters: 9/2/5/4/4/2/5/4/2/5/4/2/9, all 4 colours, no singletons, 0 canonical duplicates across all 198 shapes, flips and colour permutations included). Prompt: slide one big bead at a time saying 'slide... click!', count 'one, two, three!' as they move, slide them all back, taking turns — plus the at-2 safety line (sturdy toddler abacus, big beads fixed on rods, no loose or mouthable beads, floor or low table, grown-up close; big soft blocks pushed one at a time as the no-abacus equivalent). Research: at 2 an abacus is sliding and colour play first — pushing beads builds fine-motor control and hand-eye coordination, and moving one bead per number word makes counting concrete; real counting/adding comes later. Subject check: no Abacus tower or abacus prompt before the edit.",
   "previousGame": "classic.html",
-  "updated": "2026-12-16",
-  "version": 201
+  "updated": "2026-12-17",
+  "version": 202
 }
